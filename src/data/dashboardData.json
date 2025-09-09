@@ -1,0 +1,137 @@
+{
+  "categories": [
+    {
+      "id": "cnapp",
+      "name": "CNAPP Dashboard",
+      "widgets": []
+    },
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "type": "donut",
+          "data": {
+            "total": 2,
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#3B82F6" },
+              { "label": "Not Connected", "value": 2, "color": "#E5E7EB" }
+            ]
+          }
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "type": "donut",
+          "data": {
+            "total": 9659,
+            "segments": [
+              { "label": "Failed", "value": 108, "color": "#EF4444" },
+              { "label": "Warning", "value": 36, "color": "#F97316" },
+              { "label": "Not available", "value": 36, "color": "#EAB308" },
+              { "label": "Passed", "value": 7253, "color": "#22C55E" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "type": "no-data",
+          "data": {
+            "message": "No Graph data available!"
+          }
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "type": "no-data",
+          "data": {
+            "message": "No Graph data available!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": "image-risk-assessment",
+          "name": "Image Risk Assessment",
+          "type": "horizontal-bar",
+          "data": {
+            "title": "1470 Total vulnerabilities",
+            "segments": [
+              { "label": "Critical", "value": 45, "color": "#EF4444" },
+              { "label": "High", "value": 120, "color": "#F97316" },
+              { "label": "Medium", "value": 350, "color": "#EAB308" },
+              { "label": "Low", "value": 680, "color": "#FDE047" },
+              { "label": "Info", "value": 275, "color": "#93C5FD" }
+            ]
+          }
+        },
+        {
+          "id": "image-security-issues",
+          "name": "Image Security Issues",
+          "type": "horizontal-bar",
+          "data": {
+            "title": "2 Total images",
+            "segments": [
+              { "label": "Critical", "value": 1, "color": "#EF4444" },
+              { "label": "High", "value": 1, "color": "#F97316" },
+              { "label": "Medium", "value": 0, "color": "#EAB308" },
+              { "label": "Low", "value": 0, "color": "#FDE047" },
+              { "label": "Info", "value": 0, "color": "#93C5FD" }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "availableWidgets": [
+    {
+      "id": "cloud-accounts",
+      "name": "Cloud Accounts",
+      "category": "cspm",
+      "type": "donut"
+    },
+    {
+      "id": "cloud-account-risk",
+      "name": "Cloud Account Risk Assessment",
+      "category": "cspm",
+      "type": "donut"
+    },
+    {
+      "id": "namespace-alerts",
+      "name": "Top 5 Namespace Specific Alerts",
+      "category": "cwpp",
+      "type": "no-data"
+    },
+    {
+      "id": "workload-alerts",
+      "name": "Workload Alerts",
+      "category": "cwpp",
+      "type": "no-data"
+    },
+    {
+      "id": "image-risk-assessment",
+      "name": "Image Risk Assessment",
+      "category": "registry",
+      "type": "horizontal-bar"
+    },
+    {
+      "id": "image-security-issues",
+      "name": "Image Security Issues",
+      "category": "registry",
+      "type": "horizontal-bar"
+    }
+  ]
+}
